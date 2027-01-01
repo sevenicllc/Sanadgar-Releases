@@ -10,7 +10,7 @@
 
 ویندوز ۱۰ و ۱۱، ۶۴ بیتی • فارسی و راست‌به‌چپ • نصب بدون اینترنت همراه سه گوینده و تشخیص گفتار فارسی
 
-## [⬇ دریافت سندگر برای اندروید، نسخه آزمایشی](https://github.com/sevenicllc/Sanadgar-Releases/releases/download/android-0.1.0/Sanadgar-Android-0.1.0.apk)
+## [⬇ دریافت سندگر برای اندروید، نسخه آزمایشی](https://github.com/sevenicllc/Sanadgar-Releases/releases/download/android-0.1.1/Sanadgar-Android-0.1.1.apk)
 
 اندروید ۱۰ به بالا • نوشتن داستان و کتاب، خواندن سندها، اسکن با دوربین و صدا به متن فارسی در خود گوشی
 
